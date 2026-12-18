@@ -1,0 +1,1486 @@
+[
+  {
+    "name": "Zuzana",
+    "locale": "cs-CZ",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Ida",
+    "locale": "da-DK",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Anna",
+    "locale": "de-DE",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Steffi",
+    "locale": "de-DE",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Yannick",
+    "locale": "de-DE",
+    "gender": "VoiceGenderMale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Alexandros",
+    "locale": "el-GR",
+    "gender": "VoiceGenderMale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Karen",
+    "locale": "en-AU",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Lee",
+    "locale": "en-AU",
+    "gender": "VoiceGenderMale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Daniel",
+    "locale": "en-GB",
+    "gender": "VoiceGenderMale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Emily",
+    "locale": "en-GB",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Serena",
+    "locale": "en-GB",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Moira",
+    "locale": "en-IE",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Sangeeta",
+    "locale": "en-IN",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Jill",
+    "locale": "en-US",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Samantha",
+    "locale": "en-US",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Tom",
+    "locale": "en-US",
+    "gender": "VoiceGenderMale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Tessa",
+    "locale": "en-ZA",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Fiona",
+    "locale": "en-scotland",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Diego",
+    "locale": "es-ES",
+    "gender": "VoiceGenderMale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Monica",
+    "locale": "es-ES",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Javier",
+    "locale": "es-MX",
+    "gender": "VoiceGenderMale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Paulina",
+    "locale": "es-MX",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Mikko",
+    "locale": "fi-FI",
+    "gender": "VoiceGenderMale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Felix",
+    "locale": "fr-CA",
+    "gender": "VoiceGenderMale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Julie",
+    "locale": "fr-CA",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Sebastien",
+    "locale": "fr-FR",
+    "gender": "VoiceGenderMale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Thomas",
+    "locale": "fr-FR",
+    "gender": "VoiceGenderMale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Virginie",
+    "locale": "fr-FR",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Lekha",
+    "locale": "hi-IN",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Eszter",
+    "locale": "hu-HU",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Damayanti",
+    "locale": "id-ID",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Paolo",
+    "locale": "it-IT",
+    "gender": "VoiceGenderMale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Silvia",
+    "locale": "it-IT",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Kyoko",
+    "locale": "ja-JP",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Narae",
+    "locale": "ko-KR",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Yuna",
+    "locale": "ko-KR",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Ellen",
+    "locale": "nl-BE",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Claire",
+    "locale": "nl-NL",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Xander",
+    "locale": "nl-NL",
+    "gender": "VoiceGenderMale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Stine",
+    "locale": "no-NO",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Agata",
+    "locale": "pl-PL",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Raquel",
+    "locale": "pt-BR",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Joana",
+    "locale": "pt-PT",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Simona",
+    "locale": "ro-RO",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Milena",
+    "locale": "ru-RU",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Laura",
+    "locale": "sk-SK",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Alva",
+    "locale": "sv-SE",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Oskar",
+    "locale": "sv-SE",
+    "gender": "VoiceGenderMale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Narisa",
+    "locale": "th-TH",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Aylin",
+    "locale": "tr-TR",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Ting-Ting",
+    "locale": "zh-CN",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Sin-Ji",
+    "locale": "zh-HK",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Ya-Ling",
+    "locale": "zh-TW",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null
+  },
+  {
+    "name": "Maged",
+    "locale": "ar-SA",
+    "gender": "VoiceGenderMale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Zuzana",
+    "locale": "cs-CZ",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Ida",
+    "locale": "da-DK",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Anna",
+    "locale": "de-DE",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Steffi",
+    "locale": "de-DE",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Yannick",
+    "locale": "de-DE",
+    "gender": "VoiceGenderMale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Alexandros",
+    "locale": "el-GR",
+    "gender": "VoiceGenderMale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Melina",
+    "locale": "el-GR",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Karen",
+    "locale": "en-AU",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Lee",
+    "locale": "en-AU",
+    "gender": "VoiceGenderMale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Daniel",
+    "locale": "en-GB",
+    "gender": "VoiceGenderMale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Emily",
+    "locale": "en-GB",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Serena",
+    "locale": "en-GB",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Moira",
+    "locale": "en-IE",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Sangeeta",
+    "locale": "en-IN",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Jill",
+    "locale": "en-US",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Samantha",
+    "locale": "en-US",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Tom",
+    "locale": "en-US",
+    "gender": "VoiceGenderMale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Tessa",
+    "locale": "en-ZA",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Fiona",
+    "locale": "en-scotland",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Diego",
+    "locale": "es-ES",
+    "gender": "VoiceGenderMale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Monica",
+    "locale": "es-ES",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Javier",
+    "locale": "es-MX",
+    "gender": "VoiceGenderMale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Paulina",
+    "locale": "es-MX",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Mikko",
+    "locale": "fi-FI",
+    "gender": "VoiceGenderMale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Felix",
+    "locale": "fr-CA",
+    "gender": "VoiceGenderMale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Julie",
+    "locale": "fr-CA",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Audrey",
+    "locale": "fr-FR",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Thomas",
+    "locale": "fr-FR",
+    "gender": "VoiceGenderMale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Virginie",
+    "locale": "fr-FR",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Lekha",
+    "locale": "hi-IN",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Eszter",
+    "locale": "hu-HU",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Damayanti",
+    "locale": "id-ID",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Alice",
+    "locale": "it-IT",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Paolo",
+    "locale": "it-IT",
+    "gender": "VoiceGenderMale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Kyoko",
+    "locale": "ja-JP",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Narae",
+    "locale": "ko-KR",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Yuna",
+    "locale": "ko-KR",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Ellen",
+    "locale": "nl-BE",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Claire",
+    "locale": "nl-NL",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Xander",
+    "locale": "nl-NL",
+    "gender": "VoiceGenderMale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Stine",
+    "locale": "no-NO",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Agata",
+    "locale": "pl-PL",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Raquel",
+    "locale": "pt-BR",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Joana",
+    "locale": "pt-PT",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Simona",
+    "locale": "ro-RO",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Milena",
+    "locale": "ru-RU",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Laura",
+    "locale": "sk-SK",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Alva",
+    "locale": "sv-SE",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Oskar",
+    "locale": "sv-SE",
+    "gender": "VoiceGenderMale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Narisa",
+    "locale": "th-TH",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Aylin",
+    "locale": "tr-TR",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Ting-Ting",
+    "locale": "zh-CN",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Sin-Ji",
+    "locale": "zh-HK",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Ya-Ling",
+    "locale": "zh-TW",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null
+  },
+  {
+    "name": "Tarik",
+    "locale": "ar-SA",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Iveta",
+    "locale": "cs-CZ",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Zuzana",
+    "locale": "cs-CZ",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Magnus",
+    "locale": "da-DK",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Sara",
+    "locale": "da-DK",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Anna",
+    "locale": "de-DE",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Markus",
+    "locale": "de-DE",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Petra",
+    "locale": "de-DE",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Yannick",
+    "locale": "de-DE",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Melina",
+    "locale": "el-GR",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Nikos",
+    "locale": "el-GR",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Karen",
+    "locale": "en-AU",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Lee",
+    "locale": "en-AU",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Daniel",
+    "locale": "en-GB",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Kate",
+    "locale": "en-GB",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Oliver",
+    "locale": "en-GB",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Serena",
+    "locale": "en-GB",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Moira",
+    "locale": "en-IE",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Veena",
+    "locale": "en-IN",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Allison",
+    "locale": "en-US",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Ava",
+    "locale": "en-US",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Samantha",
+    "locale": "en-US",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Susan",
+    "locale": "en-US",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Tom",
+    "locale": "en-US",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Tessa",
+    "locale": "en-ZA",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Fiona",
+    "locale": "en-scotland",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Diego",
+    "locale": "es-AR",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Carlos",
+    "locale": "es-CO",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Soledad",
+    "locale": "es-CO",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Jorge",
+    "locale": "es-ES",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Monica",
+    "locale": "es-ES",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Angelica",
+    "locale": "es-MX",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Juan",
+    "locale": "es-MX",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Paulina",
+    "locale": "es-MX",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Satu",
+    "locale": "fi-FI",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Amelie",
+    "locale": "fr-CA",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Chantal",
+    "locale": "fr-CA",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Nicolas",
+    "locale": "fr-CA",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Audrey",
+    "locale": "fr-FR",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Aurelie",
+    "locale": "fr-FR",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Thomas",
+    "locale": "fr-FR",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Lekha",
+    "locale": "hi-IN",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Mariska",
+    "locale": "hu-HU",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Damayanti",
+    "locale": "id-ID",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Alice",
+    "locale": "it-IT",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Federica",
+    "locale": "it-IT",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Luca",
+    "locale": "it-IT",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Paola",
+    "locale": "it-IT",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Kyoko",
+    "locale": "ja-JP",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Otoya",
+    "locale": "ja-JP",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Yuna",
+    "locale": "ko-KR",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Ellen",
+    "locale": "nl-BE",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Claire",
+    "locale": "nl-NL",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Xander",
+    "locale": "nl-NL",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Henrik",
+    "locale": "no-NO",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Nora",
+    "locale": "no-NO",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Ewa",
+    "locale": "pl-PL",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Zosia",
+    "locale": "pl-PL",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Felipe",
+    "locale": "pt-BR",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Luciana",
+    "locale": "pt-BR",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Catarina",
+    "locale": "pt-PT",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Joana",
+    "locale": "pt-PT",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Ioana",
+    "locale": "ro-RO",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Katya",
+    "locale": "ru-RU",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Milena",
+    "locale": "ru-RU",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Yuri",
+    "locale": "ru-RU",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Laura",
+    "locale": "sk-SK",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Alva",
+    "locale": "sv-SE",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Klara",
+    "locale": "sv-SE",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Oskar",
+    "locale": "sv-SE",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Kanya",
+    "locale": "th-TH",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Cem",
+    "locale": "tr-TR",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Yelda",
+    "locale": "tr-TR",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Ting-Ting",
+    "locale": "zh-CN",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Sin-Ji",
+    "locale": "zh-HK",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Mei-Jia",
+    "locale": "zh-TW",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null
+  },
+  {
+    "name": "Helena",
+    "locale": "de-DE",
+    "gender": "female",
+    "era": null,
+    "footprint": "compact"
+  },
+  {
+    "name": "Helena",
+    "locale": "de-DE",
+    "gender": "female",
+    "era": null,
+    "footprint": "premium"
+  },
+  {
+    "name": "Martin",
+    "locale": "de-DE",
+    "gender": "male",
+    "era": null,
+    "footprint": "compact"
+  },
+  {
+    "name": "Martin",
+    "locale": "de-DE",
+    "gender": "male",
+    "era": null,
+    "footprint": "premium"
+  },
+  {
+    "name": "Catherine",
+    "locale": "en-AU",
+    "gender": "female",
+    "era": null,
+    "footprint": "compact"
+  },
+  {
+    "name": "Catherine",
+    "locale": "en-AU",
+    "gender": "female",
+    "era": null,
+    "footprint": "premium"
+  },
+  {
+    "name": "Gordon",
+    "locale": "en-AU",
+    "gender": "male",
+    "era": null,
+    "footprint": "compact"
+  },
+  {
+    "name": "Gordon",
+    "locale": "en-AU",
+    "gender": "male",
+    "era": null,
+    "footprint": "premium"
+  },
+  {
+    "name": "Arthur",
+    "locale": "en-GB",
+    "gender": "male",
+    "era": null,
+    "footprint": "compact"
+  },
+  {
+    "name": "Arthur",
+    "locale": "en-GB",
+    "gender": "male",
+    "era": null,
+    "footprint": "premium"
+  },
+  {
+    "name": "Martha",
+    "locale": "en-GB",
+    "gender": "female",
+    "era": null,
+    "footprint": "compact"
+  },
+  {
+    "name": "Martha",
+    "locale": "en-GB",
+    "gender": "female",
+    "era": null,
+    "footprint": "premium"
+  },
+  {
+    "name": "Aaron",
+    "locale": "en-US",
+    "gender": "male",
+    "era": null,
+    "footprint": "compact"
+  },
+  {
+    "name": "Aaron",
+    "locale": "en-US",
+    "gender": "male",
+    "era": null,
+    "footprint": "premium"
+  },
+  {
+    "name": "Nicky",
+    "locale": "en-US",
+    "gender": "female",
+    "era": null,
+    "footprint": "compact"
+  },
+  {
+    "name": "Nicky",
+    "locale": "en-US",
+    "gender": "female",
+    "era": null,
+    "footprint": "premium"
+  },
+  {
+    "name": "Daniel",
+    "locale": "fr-FR",
+    "gender": "male",
+    "era": null,
+    "footprint": "compact"
+  },
+  {
+    "name": "Daniel",
+    "locale": "fr-FR",
+    "gender": "male",
+    "era": null,
+    "footprint": "premium"
+  },
+  {
+    "name": "Marie",
+    "locale": "fr-FR",
+    "gender": "female",
+    "era": null,
+    "footprint": "compact"
+  },
+  {
+    "name": "Marie",
+    "locale": "fr-FR",
+    "gender": "female",
+    "era": null,
+    "footprint": "premium"
+  },
+  {
+    "name": "Hattori",
+    "locale": "ja-JP",
+    "gender": "male",
+    "era": null,
+    "footprint": "compact"
+  },
+  {
+    "name": "Hattori",
+    "locale": "ja-JP",
+    "gender": "male",
+    "era": null,
+    "footprint": "premium"
+  },
+  {
+    "name": "O-ren",
+    "locale": "ja-JP",
+    "gender": "female",
+    "era": null,
+    "footprint": "compact"
+  },
+  {
+    "name": "O-ren",
+    "locale": "ja-JP",
+    "gender": "female",
+    "era": null,
+    "footprint": "premium"
+  },
+  {
+    "name": "Li-mu",
+    "locale": "zh-CN",
+    "gender": "male",
+    "era": null,
+    "footprint": "compact"
+  },
+  {
+    "name": "Li-mu",
+    "locale": "zh-CN",
+    "gender": "male",
+    "era": null,
+    "footprint": "premium"
+  },
+  {
+    "name": "Yu-shu",
+    "locale": "zh-CN",
+    "gender": "female",
+    "era": null,
+    "footprint": "compact"
+  },
+  {
+    "name": "Yu-shu",
+    "locale": "zh-CN",
+    "gender": "female",
+    "era": null,
+    "footprint": "premium"
+  }
+]
